@@ -16,19 +16,21 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 ## 📚 Índice
 
-### 🐳 Container & Orchestration
+### ☁️ AWS
 
 * **AWS ECS** — [Elastic Container Service](aws-cli/ecs/README.md)
 * **AWS EKS** — [Elastic Kubernetes Service](aws-cli/eks/README.md)
 * **AWS Lambda** — [Funções, versões, aliases e logs](aws-cli/lambda.md)
 * **AWS S3 & CloudFront** — [Buckets, sync e invalidação de cache](aws-cli/s3-cloudfront.md)
-* **AWS Data Engineering** — [S3, Glue, Athena, EMR, Redshift, Kinesis e Lake Formation](aws-cli/data-engineering.md)
+
+### 🐳 Container & Orchestration
+
 * **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
+* **Docker** — [Containerization and Docker commands](devops/docker.md)
 
 ### 🚀 DevOps & Infrastructure
 
 * **Terraform** — [Infrastructure as Code essentials](devops/terraform.md)
-* **Docker** — [Containerization and Docker commands](devops/docker.md)
 * **Azure CLI** — [Comandos essenciais do Azure](devops/azure-cli.md)
 * **Git & GitHub** — [Branches, desfazer sem pânico e `gh`](devops/git-github.md)
 * **CI/CD** — [GitHub Actions e GitLab CI](devops/ci-cd.md)
@@ -41,6 +43,7 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 ### 📊 Data Engineering
 
+* **AWS Data Engineering** — [S3, Glue, Athena, EMR, Redshift, Kinesis e Lake Formation](aws-cli/data-engineering.md)
 * **Databricks CLI** — [Clusters, jobs, Unity Catalog e Asset Bundles](data/databricks-cli.md)
 
 ### 💾 Databases
