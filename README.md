@@ -17,12 +17,27 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 * **AWS ECS** — [Elastic Container Service](aws-cli/ecs/README.md)
 * **AWS EKS** — [Elastic Kubernetes Service](aws-cli/eks/README.md)
+* **AWS Lambda** — [Funções, versões, aliases e logs](aws-cli/lambda.md)
+* **AWS S3 & CloudFront** — [Buckets, sync e invalidação de cache](aws-cli/s3-cloudfront.md)
 * **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
 
 ### 🚀 DevOps & Infrastructure
 
 * **Terraform** — [Infrastructure as Code essentials](devops/terraform.md)
 * **Docker** — [Containerization and Docker commands](devops/docker.md)
+* **Azure CLI** — [Comandos essenciais do Azure](devops/azure-cli.md)
+* **Git & GitHub** — [Branches, desfazer sem pânico e `gh`](devops/git-github.md)
+* **CI/CD** — [GitHub Actions e GitLab CI](devops/ci-cd.md)
+* **Testing** — [Jest e Pytest](devops/testing.md)
+
+### 🔌 APIs
+
+* **GraphQL** — [Queries, mutations, fragments e introspection](api/graphql.md)
+* **REST** — [Boas práticas de APIs HTTP](api/rest-best-practices.md)
+
+### 📊 Data Engineering
+
+* **Databricks CLI** — [Clusters, jobs, Unity Catalog e Asset Bundles](data/databricks-cli.md)
 
 ### 💾 Databases
 
@@ -65,13 +80,16 @@ git push origin feature/novo-cheatsheet
 
 Próximos cheatsheets planejados:
 
-- [ ] AWS Lambda
-- [ ] AWS S3 & CloudFront
-- [ ] Git & GitHub
-- [ ] GraphQL
-- [ ] REST API best practices
-- [ ] Testing (Jest, Pytest)
-- [ ] CI/CD (GitHub Actions, GitLab CI)
+- [x] AWS Lambda
+- [x] AWS S3 & CloudFront
+- [x] Git & GitHub
+- [x] GraphQL
+- [x] REST API best practices
+- [x] Testing (Jest, Pytest)
+- [x] CI/CD (GitHub Actions, GitLab CI)
+- [ ] Azure Functions
+- [ ] OpenTelemetry
+- [ ] Helm
 
 ## 📄 Licença
 
@@ -92,5 +110,5 @@ MIT License — veja [LICENSE](LICENSE) para detalhes
 
 ---
 
-**Última atualização:** 2024
+**Última atualização:** dezembro de 2026
 
