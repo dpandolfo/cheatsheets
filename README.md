@@ -22,6 +22,7 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 * **AWS EKS** — [Elastic Kubernetes Service](aws-cli/eks/README.md)
 * **AWS Lambda** — [Funções, versões, aliases e logs](aws-cli/lambda.md)
 * **AWS S3 & CloudFront** — [Buckets, sync e invalidação de cache](aws-cli/s3-cloudfront.md)
+* **AWS Data Engineering** — [S3, Glue, Athena, EMR, Redshift, Kinesis e Lake Formation](aws-cli/data-engineering.md)
 * **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
 
 ### 🚀 DevOps & Infrastructure
