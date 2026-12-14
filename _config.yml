@@ -1,1 +1,6 @@
 theme: jekyll-theme-cayman
+title: Cheatsheets
+description: >-
+  Guias práticos e referências rápidas de DevOps em português —
+  AWS, Azure, Kubernetes, Terraform, Docker, Databricks e mais.
+lang: pt-BR
