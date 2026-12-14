@@ -2,6 +2,8 @@
 
 Coleção de guias práticos e referências rápidas para ferramentas, tecnologias e serviços comuns. Perfeito para consultas rápidas durante desenvolvimento.
 
+> **In English:** practical DevOps cheatsheets in Portuguese — AWS, Azure, Kubernetes, Terraform, Docker, Databricks, databases, APIs, CI/CD and testing. Each guide is self-contained and searchable; browse online or clone and grep.
+
 ## 🌐 Acesso Rápido
 
 * **[Visualizar Online](https://dpandolfo.github.io/cheatsheets/)** — Acesse os cheatsheets formatados em HTML
@@ -10,6 +12,7 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/dpandolfo/cheatsheets)
 ![GitHub repo size](https://img.shields.io/github/repo-size/dpandolfo/cheatsheets)
+![GitHub stars](https://img.shields.io/github/stars/dpandolfo/cheatsheets?style=social)
 
 ## 📚 Índice
 

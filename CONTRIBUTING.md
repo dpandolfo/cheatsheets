@@ -21,10 +21,12 @@ O repositório está organizado por categorias:
 
 ```
 cheatsheets/
-├── aws-cli/          # AWS CLI (ECS, EKS)
+├── api/              # GraphQL, REST
+├── aws-cli/          # AWS (ECS, EKS, Lambda, S3/CloudFront)
+├── data/             # Data engineering (Databricks)
+├── databases/        # PostgreSQL, Redis
+├── devops/           # Terraform, Docker, Azure, Git, CI/CD, Testing
 ├── kubernetes/       # Kubernetes & kubectl
-├── devops/           # DevOps tools (Terraform, Docker)
-├── databases/        # Database tools (PostgreSQL, Redis)
 └── README.md
 ```
 

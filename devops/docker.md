@@ -265,43 +265,43 @@ docker run -d -v /host/path:/container/path:ro my-image:latest
 
 ```bash
 # Start services (creates and starts)
-docker-compose up
+docker compose up
 
 # Start in detached mode
-docker-compose up -d
+docker compose up -d
 
 # Build services
-docker-compose build
+docker compose build
 
 # Build and start
-docker-compose up --build
+docker compose up --build
 
 # Stop services
-docker-compose down
+docker compose down
 
 # Stop without removing
-docker-compose stop
+docker compose stop
 
 # Remove services
-docker-compose rm
+docker compose rm
 
 # View logs
-docker-compose logs
+docker compose logs
 
 # Follow logs
-docker-compose logs -f
+docker compose logs -f
 
 # View logs for specific service
-docker-compose logs service-name
+docker compose logs service-name
 
 # Execute command in service
-docker-compose exec service-name bash
+docker compose exec service-name bash
 
 # Scale service
-docker-compose up -d --scale service-name=3
+docker compose up -d --scale service-name=3
 
 # View running services
-docker-compose ps
+docker compose ps
 ```
 
 ## Debugging
