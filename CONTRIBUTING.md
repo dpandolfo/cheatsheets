@@ -19,7 +19,7 @@ git checkout -b feature/seu-nome-do-cheatsheet
 
 O repositório está organizado por categorias:
 
-```
+```text
 cheatsheets/
 ├── api/              # GraphQL, REST
 ├── aws-cli/          # AWS (ECS, EKS, Lambda, S3/CloudFront)

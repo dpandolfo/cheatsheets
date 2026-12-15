@@ -100,4 +100,4 @@ databricks bundle destroy -t prod
 - Entrada em JSON: `--json @arquivo.json`
 - Ajuda por grupo: `databricks help jobs`, `databricks help clusters create`
 - Chamada REST direta quando faltar comando: `databricks api get /api/2.0/clusters/list`
-- Docs oficiais: https://docs.databricks.com/dev-tools/cli
+- Docs oficiais: [docs.databricks.com/dev-tools/cli](https://docs.databricks.com/dev-tools/cli)
