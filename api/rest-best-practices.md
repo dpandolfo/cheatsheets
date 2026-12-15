@@ -4,7 +4,7 @@ Convenções que evitam retrabalho em APIs HTTP.
 
 ## Recursos e rotas
 
-```
+```http
 GET    /users            lista
 POST   /users            cria
 GET    /users/{id}       detalhe
@@ -35,7 +35,7 @@ GET    /users/{id}/posts sub-recurso
 
 ## Paginação, filtro e ordenação
 
-```
+```http
 GET /users?page=2&per_page=50
 GET /users?status=active&sort=-created_at
 ```

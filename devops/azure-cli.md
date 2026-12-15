@@ -74,4 +74,4 @@ az monitor log-analytics query --workspace <id> --analytics-query "AzureActivity
 - `--output table` deixa quase tudo legível; `-o json` para scripts.
 - `--query` usa JMESPath: `az vm list --query "[].{nome:name, rg:resourceGroup}" -o table`
 - Antes de deletar qualquer coisa, rode com `--what-if` quando o comando suportar.
-- Status oficial de incidentes: https://azure.status.microsoft/
+- Status oficial de incidentes: [azure.status.microsoft](https://azure.status.microsoft/)
