@@ -87,13 +87,6 @@ git push origin feature/novo-cheatsheet
 
 Próximos cheatsheets planejados:
 
-- [x] AWS Lambda
-- [x] AWS S3 & CloudFront
-- [x] Git & GitHub
-- [x] GraphQL
-- [x] REST API best practices
-- [x] Testing (Jest, Pytest)
-- [x] CI/CD (GitHub Actions, GitLab CI)
 - [ ] Azure Functions
 - [ ] OpenTelemetry
 - [ ] Helm
