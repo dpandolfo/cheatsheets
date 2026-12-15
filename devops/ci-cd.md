@@ -30,16 +30,16 @@ jobs:
 Deploy manual com aprovação (environment protegido):
 
 ```yaml
-  deploy:
-    needs: test
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    environment: production
-    steps:
-      - uses: actions/checkout@v4
-      - run: ./deploy.sh
-        env:
-          TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+deploy:
+  needs: test
+  if: github.ref == 'refs/heads/main'
+  runs-on: ubuntu-latest
+  environment: production
+  steps:
+    - uses: actions/checkout@v4
+    - run: ./deploy.sh
+      env:
+        TOKEN: ${{ secrets.DEPLOY_TOKEN }}
 ```
 
 Comandos úteis:

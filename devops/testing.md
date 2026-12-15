@@ -13,19 +13,19 @@ npx jest --coverage           # cobertura
 ```
 
 ```ts
-describe('soma', () => {
-  it('soma dois números', () => {
+describe("soma", () => {
+  it("soma dois números", () => {
     expect(soma(2, 3)).toBe(5);
   });
 
-  it('rejeita entrada inválida', async () => {
-    await expect(buscarUsuario(null)).rejects.toThrow('id obrigatório');
+  it("rejeita entrada inválida", async () => {
+    await expect(buscarUsuario(null)).rejects.toThrow("id obrigatório");
   });
 });
 
 // Mock de módulo
-jest.mock('./api');
-const api = jest.mocked(await import('./api'));
+jest.mock("./api");
+const api = jest.mocked(await import("./api"));
 api.buscar.mockResolvedValue({ id: 1 });
 ```
 

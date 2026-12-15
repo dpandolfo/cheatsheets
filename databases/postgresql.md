@@ -213,7 +213,7 @@ SELECT email, COUNT(*) FROM users GROUP BY email;
 SELECT email, COUNT(*) as count FROM users GROUP BY email HAVING COUNT(*) > 1;
 
 -- Aggregate functions
-SELECT 
+SELECT
   COUNT(*) as total,
   AVG(total) as average,
   MAX(total) as maximum,
@@ -331,19 +331,19 @@ pg_restore -U postgres -d mydb -t users backup.dump
 SELECT * FROM pg_stat_activity;
 
 -- Show long-running queries
-SELECT pid, query, query_start FROM pg_stat_activity 
+SELECT pid, query, query_start FROM pg_stat_activity
   WHERE query != '<IDLE>' ORDER BY query_start;
 
 -- Kill long-running query
-SELECT pg_terminate_backend(pid) FROM pg_stat_activity 
+SELECT pg_terminate_backend(pid) FROM pg_stat_activity
   WHERE pid <> pg_backend_pid() AND query_start < NOW() - INTERVAL '10 minutes';
 
 -- Check database size
-SELECT pg_database.datname, pg_size_pretty(pg_database_size(pg_database.datname)) 
+SELECT pg_database.datname, pg_size_pretty(pg_database_size(pg_database.datname))
   FROM pg_database;
 
 -- Check table size
-SELECT tablename, pg_size_pretty(pg_total_relation_size(schemaname||'.'||tablename)) 
+SELECT tablename, pg_size_pretty(pg_total_relation_size(schemaname||'.'||tablename))
   FROM pg_tables WHERE schemaname = 'public';
 
 -- Analyze query plan
@@ -358,18 +358,18 @@ VACUUM ANALYZE;
 
 ## Useful psql Commands
 
-| Command | Purpose |
-|---------|---------|
-| `\l` | List databases |
-| `\c database` | Connect to database |
-| `\dt` | List tables |
-| `\d table` | Show table structure |
-| `\du` | List users |
-| `\dn` | List schemas |
-| `\di` | List indexes |
-| `\dv` | List views |
-| `\df` | List functions |
-| `\e` | Open editor |
-| `\i file.sql` | Execute SQL file |
+| Command       | Purpose              |
+| ------------- | -------------------- |
+| `\l`          | List databases       |
+| `\c database` | Connect to database  |
+| `\dt`         | List tables          |
+| `\d table`    | Show table structure |
+| `\du`         | List users           |
+| `\dn`         | List schemas         |
+| `\di`         | List indexes         |
+| `\dv`         | List views           |
+| `\df`         | List functions       |
+| `\e`          | Open editor          |
+| `\i file.sql` | Execute SQL file     |
 | `\o file.txt` | Write output to file |
-| `\q` | Quit |
+| `\q`          | Quit                 |

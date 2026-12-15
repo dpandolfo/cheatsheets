@@ -12,9 +12,16 @@ query GetUser($id: ID!) {
     email
     posts(first: 10, orderBy: CREATED_AT_DESC) {
       edges {
-        node { id title publishedAt }
+        node {
+          id
+          title
+          publishedAt
+        }
       }
-      pageInfo { hasNextPage endCursor }
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
     }
   }
 }
@@ -31,8 +38,14 @@ Variáveis:
 ```graphql
 mutation CreatePost($input: CreatePostInput!) {
   createPost(input: $input) {
-    post { id title }
-    errors { field message }
+    post {
+      id
+      title
+    }
+    errors {
+      field
+      message
+    }
   }
 }
 ```
@@ -47,8 +60,12 @@ fragment UserFields on User {
 }
 
 query {
-  me: viewer { ...UserFields }
-  author: user(id: "42") { ...UserFields }
+  me: viewer {
+    ...UserFields
+  }
+  author: user(id: "42") {
+    ...UserFields
+  }
 }
 ```
 
@@ -57,14 +74,28 @@ query {
 ```graphql
 query {
   __schema {
-    queryType { fields { name } }
-    mutationType { fields { name } }
+    queryType {
+      fields {
+        name
+      }
+    }
+    mutationType {
+      fields {
+        name
+      }
+    }
   }
 }
 
 query {
   __type(name: "User") {
-    fields { name type { name kind } }
+    fields {
+      name
+      type {
+        name
+        kind
+      }
+    }
   }
 }
 ```
