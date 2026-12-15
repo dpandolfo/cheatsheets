@@ -26,6 +26,7 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 ### 🐳 Container & Orchestration
 
 - **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
+- **Helm** — [Charts, values, upgrade e rollback](kubernetes/helm.md)
 - **Docker** — [Containerization and Docker commands](devops/docker.md)
 
 ### 🚀 DevOps & Infrastructure
@@ -89,7 +90,6 @@ Próximos cheatsheets planejados:
 
 - [ ] Azure Functions
 - [ ] OpenTelemetry
-- [ ] Helm
 
 ## 📄 Licença
 
