@@ -267,15 +267,15 @@ terraform import aws_instance.example i-1234567
 
 ## Useful Commands Summary
 
-| Command | Purpose |
-|---------|---------|
-| `terraform init` | Initialize directory |
-| `terraform plan` | Preview changes |
-| `terraform apply` | Apply changes |
-| `terraform destroy` | Destroy resources |
-| `terraform validate` | Check configuration |
-| `terraform fmt` | Format code |
-| `terraform state` | Manage state |
-| `terraform import` | Import existing resources |
-| `terraform output` | Display outputs |
-| `terraform workspace` | Manage workspaces |
+| Command               | Purpose                   |
+| --------------------- | ------------------------- |
+| `terraform init`      | Initialize directory      |
+| `terraform plan`      | Preview changes           |
+| `terraform apply`     | Apply changes             |
+| `terraform destroy`   | Destroy resources         |
+| `terraform validate`  | Check configuration       |
+| `terraform fmt`       | Format code               |
+| `terraform state`     | Manage state              |
+| `terraform import`    | Import existing resources |
+| `terraform output`    | Display outputs           |
+| `terraform workspace` | Manage workspaces         |

@@ -50,10 +50,13 @@ Siga este padrão ao criar cheatsheets:
 Descrição breve (opcional).
 
 \`\`\`bash
+
 # Comentário explicativo
+
 comando exemplo
 
 # Outro comando
+
 comando com argumentos
 \`\`\`
 
@@ -101,7 +104,8 @@ Se adicionar um novo cheatsheet:
 
 ```markdown
 ### Nova Categoria
-* [Ferramenta](path/to/cheatsheet.md) — Descrição breve
+
+- [Ferramenta](path/to/cheatsheet.md) — Descrição breve
 ```
 
 ### 6. Commit e Push
@@ -175,10 +179,13 @@ Quando relevante, inclua exemplos de troubleshooting:
 ### Problema: Serviço não inicia
 
 \`\`\`bash
+
 # Verifique logs
+
 kubectl logs my-pod
 
 # Verifique eventos
+
 kubectl describe pod my-pod
 \`\`\`
 ```

@@ -19,19 +19,19 @@ GET    /users/{id}/posts sub-recurso
 
 ## Status codes que importam
 
-| Código | Uso |
-|---|---|
-| 200 | OK |
-| 201 | Criado (retorne `Location` do novo recurso) |
-| 204 | Sem conteúdo (DELETE, PUT sem corpo) |
-| 400 | Requisição inválida |
-| 401 | Não autenticado |
-| 403 | Autenticado, sem permissão |
-| 404 | Não encontrado |
-| 409 | Conflito (ex.: e-mail já existe) |
-| 422 | Validação de campos falhou |
-| 429 | Rate limit (retorne `Retry-After`) |
-| 500 | Erro do servidor (sem vazar stack trace) |
+| Código | Uso                                         |
+| ------ | ------------------------------------------- |
+| 200    | OK                                          |
+| 201    | Criado (retorne `Location` do novo recurso) |
+| 204    | Sem conteúdo (DELETE, PUT sem corpo)        |
+| 400    | Requisição inválida                         |
+| 401    | Não autenticado                             |
+| 403    | Autenticado, sem permissão                  |
+| 404    | Não encontrado                              |
+| 409    | Conflito (ex.: e-mail já existe)            |
+| 422    | Validação de campos falhou                  |
+| 429    | Rate limit (retorne `Retry-After`)          |
+| 500    | Erro do servidor (sem vazar stack trace)    |
 
 ## Paginação, filtro e ordenação
 
@@ -44,7 +44,7 @@ Resposta com metadados:
 
 ```json
 {
-  "data": [ { "id": 1, "name": "Ana" } ],
+  "data": [{ "id": 1, "name": "Ana" }],
   "meta": { "page": 2, "per_page": 50, "total": 137 }
 }
 ```

@@ -6,7 +6,7 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 ## 🌐 Acesso Rápido
 
-* **[Visualizar Online](https://dpandolfo.github.io/cheatsheets/)** — Acesse os cheatsheets formatados em HTML
+- **[Visualizar Online](https://dpandolfo.github.io/cheatsheets/)** — Acesse os cheatsheets formatados em HTML
 
 ## 📊 Status do Repositório
 
@@ -18,38 +18,38 @@ Coleção de guias práticos e referências rápidas para ferramentas, tecnologi
 
 ### ☁️ AWS
 
-* **AWS ECS** — [Elastic Container Service](aws-cli/ecs/README.md)
-* **AWS EKS** — [Elastic Kubernetes Service](aws-cli/eks/README.md)
-* **AWS Lambda** — [Funções, versões, aliases e logs](aws-cli/lambda.md)
-* **AWS S3 & CloudFront** — [Buckets, sync e invalidação de cache](aws-cli/s3-cloudfront.md)
+- **AWS ECS** — [Elastic Container Service](aws-cli/ecs/README.md)
+- **AWS EKS** — [Elastic Kubernetes Service](aws-cli/eks/README.md)
+- **AWS Lambda** — [Funções, versões, aliases e logs](aws-cli/lambda.md)
+- **AWS S3 & CloudFront** — [Buckets, sync e invalidação de cache](aws-cli/s3-cloudfront.md)
 
 ### 🐳 Container & Orchestration
 
-* **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
-* **Docker** — [Containerization and Docker commands](devops/docker.md)
+- **Kubernetes** — [kubectl essentials and commands](kubernetes/kubectl.md)
+- **Docker** — [Containerization and Docker commands](devops/docker.md)
 
 ### 🚀 DevOps & Infrastructure
 
-* **Terraform** — [Infrastructure as Code essentials](devops/terraform.md)
-* **Azure CLI** — [Comandos essenciais do Azure](devops/azure-cli.md)
-* **Git & GitHub** — [Branches, desfazer sem pânico e `gh`](devops/git-github.md)
-* **CI/CD** — [GitHub Actions e GitLab CI](devops/ci-cd.md)
-* **Testing** — [Jest e Pytest](devops/testing.md)
+- **Terraform** — [Infrastructure as Code essentials](devops/terraform.md)
+- **Azure CLI** — [Comandos essenciais do Azure](devops/azure-cli.md)
+- **Git & GitHub** — [Branches, desfazer sem pânico e `gh`](devops/git-github.md)
+- **CI/CD** — [GitHub Actions e GitLab CI](devops/ci-cd.md)
+- **Testing** — [Jest e Pytest](devops/testing.md)
 
 ### 🔌 APIs
 
-* **GraphQL** — [Queries, mutations, fragments e introspection](api/graphql.md)
-* **REST** — [Boas práticas de APIs HTTP](api/rest-best-practices.md)
+- **GraphQL** — [Queries, mutations, fragments e introspection](api/graphql.md)
+- **REST** — [Boas práticas de APIs HTTP](api/rest-best-practices.md)
 
 ### 📊 Data Engineering
 
-* **AWS Data Engineering** — [S3, Glue, Athena, EMR, Redshift, Kinesis e Lake Formation](aws-cli/data-engineering.md)
-* **Databricks CLI** — [Clusters, jobs, Unity Catalog e Asset Bundles](data/databricks-cli.md)
+- **AWS Data Engineering** — [S3, Glue, Athena, EMR, Redshift, Kinesis e Lake Formation](aws-cli/data-engineering.md)
+- **Databricks CLI** — [Clusters, jobs, Unity Catalog e Asset Bundles](data/databricks-cli.md)
 
 ### 💾 Databases
 
-* **PostgreSQL** — [SQL database essentials and commands](databases/postgresql.md)
-* **Redis** — [In-memory data store commands and patterns](databases/redis.md)
+- **PostgreSQL** — [SQL database essentials and commands](databases/postgresql.md)
+- **Redis** — [In-memory data store commands and patterns](databases/redis.md)
 
 ## 🚀 Como Usar
 
@@ -118,4 +118,3 @@ MIT License — veja [LICENSE](LICENSE) para detalhes
 ---
 
 **Última atualização:** dezembro de 2026
-
